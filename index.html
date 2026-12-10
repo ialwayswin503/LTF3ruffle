@@ -1,0 +1,25 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+
+  </head>
+  <body>
+    
+    <object>
+        <embed src="LTF3.swf" width="550" height="400" />
+    </object>
+
+    <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+    <script>
+    window.RufflePlayer = window.RufflePlayer || {};
+    window.addEventListener("load", (event) => {
+        const ruffle = window.RufflePlayer.newest();
+        const player = ruffle.createPlayer();
+        const container = document.getElementById("container");
+        container.appendChild(player);
+        player.ruffle().load("movie.swf");
+    });
+</script>
+<script src="ruffle.js"></script>
+  </body>
+</html>
