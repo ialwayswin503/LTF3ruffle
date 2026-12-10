@@ -17,8 +17,11 @@
         const player = ruffle.createPlayer();
         const container = document.getElementById("container");
         container.appendChild(player);
-        player.ruffle().load("movie.swf");
-    });
+        player.ruffle().load({
+    // These are only a few example options:
+            url: "LTF3.swf", // A string, indicating the SWF file to load (e.g. "movie.swf").
+            allowScriptAccess: false, // A boolean indicating whether the file is allowed to interact with the page through JavaScript.
+          });
 </script>
 <script src="ruffle.js"></script>
   </body>
