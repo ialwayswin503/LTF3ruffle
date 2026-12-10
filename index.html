@@ -1,28 +1,29 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="en">
   <head>
-
+    <meta charset="UTF-8" />
+    <title>Ruffle Player</title>
   </head>
   <body>
-    
-    <object>
-        <embed src="https://github.com/ialwayswin503/LearnToFly3/blob/gh-pages/qOzPxl4TTIqgMm.swf" width="550" height="400" />
-    </object>
+    <div id="container"></div>
 
     <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
     <script>
-    window.RufflePlayer = window.RufflePlayer || {};
-    window.addEventListener("load", (event) => {
+      window.RufflePlayer = window.RufflePlayer || {};
+      window.addEventListener("load", () => {
         const ruffle = window.RufflePlayer.newest();
         const player = ruffle.createPlayer();
         const container = document.getElementById("container");
+
+        player.style.width = "550px";
+        player.style.height = "400px";
         container.appendChild(player);
+
         player.ruffle().load({
-    // These are only a few example options:
-            url: "https://github.com/ialwayswin503/LearnToFly3/blob/gh-pages/qOzPxl4TTIqgMm.swf", // A string, indicating the SWF file to load (e.g. "movie.swf").
-            allowScriptAccess: false, // A boolean indicating whether the file is allowed to interact with the page through JavaScript.
-          });
-</script>
-<script src="ruffle.js"></script>
+          url: "https://raw.githubusercontent.com/ialwayswin503/LearnToFly3/refs/heads/gh-pages/qOzPxl4TTIqgMm.swf",
+          allowScriptAccess: false
+        });
+      });
+    </script>
   </body>
 </html>
