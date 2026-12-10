@@ -13,6 +13,6 @@ function hi(e) {
    } else (e.key === "g" || e.key === "G") {
       document.getElementById("codes").textContent = "Why are you gae?";
    } else if (e.key === x) {
-     document.getElementById("codes".textContext = "HOW?!";
+     document.getElementById("codes").textContext = "HOW?!";
    }
 }
