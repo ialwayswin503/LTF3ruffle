@@ -1,3 +1,51 @@
 #container {
+  justify-content: center;
+  position: absolute;
+  border-style: solid;
+  border-width: 10px;
+  
  
+}
+
+#container:nth-child(1):before,
+#container:nth-child(1):after {
+    background: conic-gradient(from var(--angle), #0c63e7, #060c21, #d11149, #060c21, #0c63e7);
+}
+
+#container:nth-child(2):before,
+#container:nth-child(2):after {
+    background: conic-gradient(from var(--angle), #f35807, #060c21, #36d709, #060c21, #f35807);
+}
+
+#container:nth-child(3):before,
+#container:nth-child(3):after {
+    background: conic-gradient(from var(--angle), #dfff00, #060c21, #9600ff, #060c21, #dfff00);
+}
+
+
+
+#container:hover::before,
+#container:hover::after {
+    animation: glowing-border 3.5s linear infinite;
+}
+
+#container:hover::after {
+    animation: glowing-border 3.5s linear infinite, blur-effect 3.5s linear infinite;
+}
+
+
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 53deg;
+    inherits: false;
+}
+
+@keyframes glowing-border {
+    from {
+        --angle: 53deg;
+    }
+
+    to {
+        --angle: 413deg;
+    }
 }
